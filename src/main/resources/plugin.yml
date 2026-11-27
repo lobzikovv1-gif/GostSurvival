@@ -1,0 +1,14 @@
+
+name: GostSurvival
+version: 0.1.0
+main: ru.gostsurvival.GostSurvival
+api-version: '1.20'
+author: lobzikovv1-gif
+description: Rust-inspired survival experience
+
+commands:
+  gost:
+    description: Main GostSurvival command
+    usage: /gost
+    aliases:
+      - gs
